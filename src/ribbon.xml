@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+  <ribbon>
+    <tabs>
+      <tab idMso="TabHome">
+        <group id="WordPaletteGroup" label="Рисунок" insertAfterMso="GroupClipboard">
+          <button id="WordPaletteOpen" label="Палитра" size="large" imageMso="PictureColorMenu" onAction="WordPaletteOnAction" screentip="Цвета рисунка" supertip="Сравните оригинал и результат, инвертируйте цвета или замените отдельные оттенки выбранного рисунка."/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
